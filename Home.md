@@ -4,9 +4,9 @@ Velocity Calculator is an Android app that caluclates the speed of an object in 
 
 You need to calibrate it once before you can use it. Read [[|Calibration]] for this.
 
-For the app to work, the video must follow the followwing terms:
+For the app to work, the video must follow the following terms:
 * It should not be shorter than 1 second.
 * The camera should not move.
 * The object must be visible at the start and the end of the video.
 
-You can find a tutorial on how to use this app [[|here].
+You can find a tutorial on how to use this app [[|here]].
