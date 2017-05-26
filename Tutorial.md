@@ -1,4 +1,3 @@
-## Tutorial
 This page shows you how to use the app. Before you can use it you have to calibrate it once. Please read [[Calibration|Calibration]] for this.
 
 **1. Open or capture the video.**  
