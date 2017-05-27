@@ -1,6 +1,6 @@
 ## Welcome to the VelocityCalculator wiki!
 
-Velocity Calculator is an Android app that caluclates the speed of an object in video.  
+Velocity Calculator is an Android app that calculates the speed of an object in video.  
 
 You need to calibrate it once before you can use it. Read [[Calibration|Calibration]] for this.
 
